@@ -3,8 +3,6 @@ mss
 opencv-python
 numpy
 Pillow
-pynput
-pywin32
-pygetwindow
 keyboard
 pystray
+pywin32
