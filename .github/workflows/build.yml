@@ -21,6 +21,7 @@ jobs:
         run: pip install -r requirements.txt pyinstaller
 
       - name: Build EXE
+        shell: cmd
         run: >
           pyinstaller --onefile --windowed --name ScreenCraft
           --collect-all customtkinter --collect-all mss
