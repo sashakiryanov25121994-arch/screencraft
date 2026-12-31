@@ -1,8 +1,0 @@
-customtkinter
-mss
-opencv-python
-numpy
-Pillow
-keyboard
-pystray
-pywin32
