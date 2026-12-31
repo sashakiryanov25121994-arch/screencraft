@@ -22,9 +22,10 @@ jobs:
 
       - name: Build EXE (onedir)
         run: >
-          pyinstaller --noconfirm --windowed --onedir --name ScreenCraft
+          pyinstaller --noconfirm --clean --onedir --windowed --name ScreenCraft
           --collect-all customtkinter --collect-all mss
-          --hidden-import keyboard --hidden-import pystray
+          --hidden-import pynput.keyboard._win32
+          --hidden-import pynput.mouse._win32
           screencraft.pyw
 
       - name: Save EXE as artifact
